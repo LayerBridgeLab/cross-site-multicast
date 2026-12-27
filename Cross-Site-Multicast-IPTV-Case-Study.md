@@ -2,9 +2,9 @@
 
 *An operational case study using two residential UniFi networks*
 
-**Author (provisional pseudonym): LayerBridge Lab**
+**Author: LayerBridge Lab**
 
-**Draft v0.2 — private review candidate, not yet published**
+**Version 1.0 — First public edition**
 
 ## Abstract
 
